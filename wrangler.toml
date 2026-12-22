@@ -1,0 +1,7 @@
+name = "mazingvpn-mirror"
+main = "worker.js"
+compatibility_date = "2026-12-22"
+workers_dev = true
+
+[observability]
+enabled = true
